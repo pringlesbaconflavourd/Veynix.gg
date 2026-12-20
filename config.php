@@ -12,9 +12,9 @@ $config = [
     'enabled'  => true,
     'host'     => '127.0.0.1',
     'port'     => 3306,
-    'dbname'   => 'vaynix',
-    'user'     => 'vaynixdata',
-    'pass'     => '/X/uPc[kkW]E1.h!',   // set in config.local.php
+    'dbname'   => 'none', // your Name of database
+    'user'     => 'none', // your user of database
+    'pass'     => 'none',   // your password of database
     'charset'  => 'utf8mb4',
   ],
 
@@ -40,7 +40,7 @@ $config = [
     // XAMPP example: 'http://localhost/vaynix.gg'
     // Production PHP host example: 'https://app.vaynix.gg'
     // MUST match where these PHP files actually run (not the Next.js marketing site)
-    'base_url' => 'https://vortexhub.eu/vaynix.gg',
+    'base_url' => 'none',
   ],
 
   /**
@@ -58,8 +58,8 @@ $config = [
     ],
     'discord' => [
       'enabled'       => true,
-      'client_id'     => '1571776802567749733',
-      'client_secret' => 'v95s5Pxbij7vxK78eva9--jmkAmdMO2b',   // set in config.local.php
+      'client_id'     => 'none',
+      'client_secret' => 'none',   // set in config.local.php
       'scopes'        => 'identify email',
     ],
   ],
